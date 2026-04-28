@@ -65,7 +65,7 @@ function showToast(msg) {
 
 // ===== TRACKING (Google Apps Script) =====
 // ↓↓↓ GASのWebアプリURLをここに貼り付け ↓↓↓
-const GAS_ENDPOINT = '';
+const GAS_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxrIx8x6kuusk2pqAv6lm1EJOCy2M3_pV0SLh3AACB3T_iOONfIUOr7LZd4Le9akIIT/exec';
 
 // ページ読み込み時にIPアドレスを取得
 let clientIP = '';
