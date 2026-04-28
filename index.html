@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>TASEN（他薦）〜友達のせいにしていいマチアプ〜</title>
+  <meta name="description" content="『TASEN』は、親友があなたの代わりにプロフィールを書き、相手を探し、デートまでセッティングする完全他薦型エージェントアプリ。自己肯定感回復・恋愛リハビリテーション。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ========== LOADING SCREEN ========== -->
+  <div id="loading-screen" class="loading-screen">
+    <div class="loading-content">
+      <div class="loading-logo">TASEN</div>
+      <div class="loading-sub">他薦</div>
+      <div class="loading-bar-wrapper">
+        <div class="loading-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== HEADER (FIXED NAV) ========== -->
+  <header id="main-header" class="header">
+    <div class="header-inner">
+      <a href="#" class="header-logo">
+        <span class="logo-text">TASEN</span>
+        <span class="logo-badge">β</span>
+      </a>
+      <button id="cta-header-btn" class="header-cta">はじめる</button>
+    </div>
+  </header>
+
+  <!-- ========== SECTION 1: HERO / FIRST VIEW ========== -->
+  <section id="hero" class="hero-section">
+    <div class="hero-bg-particles" id="hero-particles"></div>
+    <div class="hero-content">
+      <div class="hero-badge animate-in">
+        <span class="badge-icon">💌</span>
+        <span>完全他薦型マッチングアプリ</span>
+      </div>
+      <h1 class="hero-title animate-in">
+        <span class="hero-title-main">TASEN</span>
+        <span class="hero-title-kanji">他薦</span>
+      </h1>
+      <p class="hero-subtitle animate-in">
+        〜友達のせいにしていいマチアプ〜
+      </p>
+      <p class="hero-catchcopy animate-in">
+        「友達が勝手にやった」が、<br>
+        <em>最高の言い訳。</em>
+      </p>
+      <p class="hero-description animate-in">
+        自分から出会いを探す「ガツガツ感」に疲れていませんか？<br>
+        『TASEN』は、あなたの魅力の一番の理解者である<strong>「親友」</strong>が、<br>
+        あなたの代わりにプロフィールを書き、相手を探し、<br>
+        デートまでセッティングする<strong>完全他薦型エージェントアプリ</strong>。
+      </p>
+
+      <!-- Phone mockups -->
+      <div class="hero-phones animate-in">
+        <div class="phone-mockup phone-left">
+          <div class="phone-frame">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <img src="izakaya_friends.png" alt="友達が居酒屋であなたの魅力を入力中" class="phone-img">
+              <div class="phone-overlay">
+                <div class="phone-chat-bubble">
+                  <span class="bubble-avatar">👩</span>
+                  <div class="bubble-text">
+                    <span class="bubble-name">さくら</span>
+                    <p>こいつの良さはさ〜、まず笑顔が天才的なのよ😂✨</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="phone-caption">エージェント（友達）の画面</p>
+        </div>
+        <div class="phone-connector">
+          <div class="connector-line"></div>
+          <div class="connector-icon">💕</div>
+          <div class="connector-line"></div>
+        </div>
+        <div class="phone-mockup phone-right">
+          <div class="phone-frame">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <img src="notification_screen.png" alt="通知が届いた画面" class="phone-img">
+              <div class="phone-overlay notification-overlay">
+                <div class="notification-card">
+                  <div class="notif-header">
+                    <span class="notif-icon">📩</span>
+                    <span class="notif-label">TASEN通知</span>
+                  </div>
+                  <p class="notif-text">親友<strong>「さくら」</strong>から<br><em>『あなたの推しポイント（取扱説明書）』</em><br>が届きました。</p>
+                  <p class="notif-sub">出会いを承認しますか？</p>
+                  <button class="notif-btn" id="notif-accept-btn">
+                    <span>🙄</span> 仕方ないから行く
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="phone-caption">プレイヤー（あなた）の画面</p>
+        </div>
+      </div>
+
+      <p class="hero-tagline animate-in">
+        「仕方ないなぁ、行ってやるか」から始まる、<br>
+        現代人のための<strong>自己肯定感回復・恋愛リハビリテーション</strong>です。
+      </p>
+
+      <div class="hero-cta animate-in">
+        <button id="hero-start-btn" class="btn-primary btn-glow">
+          <span>友達に推してもらう</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+        <button id="hero-agent-btn" class="btn-secondary">
+          <span>友達を推す（エージェント）</span>
+        </button>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-dot"></div>
+      </div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 2: PROBLEM ========== -->
+  <section id="problem" class="section problem-section">
+    <div class="section-inner">
+      <div class="section-label animate-on-scroll">
+        <span class="label-icon">⚡</span>
+        <span>PROBLEM</span>
+      </div>
+      <h2 class="section-title animate-on-scroll">
+        マッチングアプリは、<br>
+        実は<span class="text-gradient">メンタルを削っている</span>
+      </h2>
+      <p class="section-subtitle animate-on-scroll">
+        なぜこれが「ヘルスケア」なのか？
+      </p>
+
+      <div class="problem-cards">
+        <div class="problem-card animate-on-scroll" data-delay="0">
+          <div class="problem-card-icon">
+            <div class="icon-circle icon-red">
+              <span>😮‍💨</span>
+            </div>
+          </div>
+          <div class="problem-card-content">
+            <h3>スワイプ疲労</h3>
+            <p class="problem-label">自己PRの精神的苦痛</p>
+            <p>自分で自分を売り込み、見知らぬ人を品定めし続けるシステムは、自己肯定感を著しく<strong>消耗</strong>させます。</p>
+          </div>
+          <div class="problem-card-meter">
+            <div class="meter-label">メンタルダメージ</div>
+            <div class="meter-bar"><div class="meter-fill meter-high" style="--target-width: 85%"></div></div>
+          </div>
+        </div>
+
+        <div class="problem-card animate-on-scroll" data-delay="100">
+          <div class="problem-card-icon">
+            <div class="icon-circle icon-orange">
+              <span>😳</span>
+            </div>
+          </div>
+          <div class="problem-card-content">
+            <h3>ガツガツ羞恥心</h3>
+            <p class="problem-label">「必死な自分」への嫌悪</p>
+            <p>恋愛に奥手な人にとって「必死になっている自分」を認めるのは心理的ハードルが<strong>高すぎ</strong>ます。</p>
+          </div>
+          <div class="problem-card-meter">
+            <div class="meter-label">心理的ハードル</div>
+            <div class="meter-bar"><div class="meter-fill meter-mid" style="--target-width: 72%"></div></div>
+          </div>
+        </div>
+
+        <div class="problem-card animate-on-scroll" data-delay="200">
+          <div class="problem-card-icon">
+            <div class="icon-circle icon-purple">
+              <span>💔</span>
+            </div>
+          </div>
+          <div class="problem-card-content">
+            <h3>失恋ダウン</h3>
+            <p class="problem-label">HP（気力）ゼロ状態</p>
+            <p>傷ついている時は「自分には魅力がない」と思い込んでおり、自ら動く<strong>気力がゼロ</strong>の状態です。</p>
+          </div>
+          <div class="problem-card-meter">
+            <div class="meter-label">残りHP</div>
+            <div class="meter-bar"><div class="meter-fill meter-low" style="--target-width: 8%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 3: VALUE PROPOSITION ========== -->
+  <section id="value" class="section value-section">
+    <div class="section-inner">
+      <div class="section-label animate-on-scroll">
+        <span class="label-icon">💡</span>
+        <span>VALUE PROPOSITION</span>
+      </div>
+      <h2 class="section-title animate-on-scroll">
+        <span class="text-gradient">「他者からの承認」</span>を通じた<br>メンタルヘルスケア
+      </h2>
+      <p class="section-subtitle animate-on-scroll">
+        ただの出会い系ではありません。
+      </p>
+
+      <div class="value-cards">
+        <div class="value-card animate-on-scroll" data-delay="0">
+          <div class="value-number">01</div>
+          <div class="value-icon-wrap">
+            <span class="value-emoji">💊</span>
+          </div>
+          <h3>自己肯定感の処方箋</h3>
+          <p class="value-sub">他己分析セラピー</p>
+          <p>友達が書いてくれた「自分の魅力（推しポイント）」を読むこと自体が、強力な<strong>セラピー</strong>になります。自分で書く痛いプロフィールとはお別れ。</p>
+          <div class="value-tag">
+            <span>🩹</span> 自己肯定感の回復
+          </div>
+        </div>
+
+        <div class="value-card animate-on-scroll" data-delay="100">
+          <div class="value-number">02</div>
+          <div class="value-icon-wrap">
+            <span class="value-emoji">🛡️</span>
+          </div>
+          <h3>「言い訳」で守る心</h3>
+          <p class="value-sub">心理的安全性の確保</p>
+          <p>「友達が勝手に登録したから」「お前が勧めるなら…」という大義名分で、<strong>プライドを守った</strong>まま自然に出会いの場へ復帰。</p>
+          <div class="value-tag">
+            <span>🔒</span> 心理的安全性
+          </div>
+        </div>
+
+        <div class="value-card animate-on-scroll" data-delay="200">
+          <div class="value-number">03</div>
+          <div class="value-icon-wrap">
+            <span class="value-emoji">🎯</span>
+          </div>
+          <h3>責任の分散</h3>
+          <p class="value-sub">ダメージコントロール</p>
+          <p>デートが失敗しても「お前が紹介した奴、全然合わなかったぞ！（笑）」と友達のせいにできるため、<strong>再び傷つくリスク</strong>を最小限に。</p>
+          <div class="value-tag">
+            <span>💪</span> ダメージ最小化
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 4: FEATURES ========== -->
+  <section id="features" class="section features-section">
+    <div class="section-inner">
+      <div class="section-label animate-on-scroll">
+        <span class="label-icon">⚙️</span>
+        <span>FEATURES</span>
+      </div>
+      <h2 class="section-title animate-on-scroll">
+        <span class="text-gradient">4つの主要機能</span>
+      </h2>
+
+      <div class="features-list">
+        <!-- Feature 1 -->
+        <div class="feature-item animate-on-scroll" data-delay="0">
+          <div class="feature-badge">エージェント用</div>
+          <div class="feature-header">
+            <div class="feature-num">①</div>
+            <h3>トリセツ作成機能</h3>
+          </div>
+          <p class="feature-desc">友達（エージェント）が、「こいつの本当の魅力」「こういう人は合わない」「取扱注意ポイント」を入力。本人には見えない自分の良さが言語化されます。</p>
+          <!-- Interactive Demo -->
+          <div class="feature-demo torisetsu-demo">
+            <div class="demo-phone">
+              <div class="demo-screen">
+                <div class="demo-app-bar">
+                  <span>📝</span> トリセツ作成
+                </div>
+                <div class="torisetsu-form">
+                  <div class="torisetsu-field">
+                    <label>推しポイント 💕</label>
+                    <div class="torisetsu-input" id="torisetsu-good">
+                      <span class="typing-text" data-text="笑顔が100点満点。あと料理が神レベル🍳">笑顔が100点満点。あと料理が神レベル🍳</span>
+                      <span class="typing-cursor">|</span>
+                    </div>
+                  </div>
+                  <div class="torisetsu-field">
+                    <label>取扱注意 ⚠️</label>
+                    <div class="torisetsu-input">朝はローテンションなので、デートは午後推奨☀️</div>
+                  </div>
+                  <div class="torisetsu-field">
+                    <label>合わないタイプ 🚫</label>
+                    <div class="torisetsu-input">時間にルーズな人はNG。あとインドア派すぎる人🏠</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-item animate-on-scroll" data-delay="100">
+          <div class="feature-badge">エージェント用</div>
+          <div class="feature-header">
+            <div class="feature-num">②</div>
+            <h3>代理マッチング</h3>
+          </div>
+          <p class="feature-desc">「うちの親友」と「相手の親友」のプロフィールを持ち寄り、友達同士が裏でスワイプ＆交渉。「この二人、合いそうじゃない？」と結託します。</p>
+          <div class="feature-demo match-demo">
+            <div class="match-cards-wrapper">
+              <div class="match-card-left">
+                <div class="match-avatar">🧑</div>
+                <div class="match-name">あなたの親友</div>
+                <div class="match-tags">
+                  <span>笑顔◎</span><span>料理神</span><span>午後デート推奨</span>
+                </div>
+              </div>
+              <div class="match-vs">
+                <div class="match-heart" id="match-heart">💕</div>
+                <span class="match-text">MATCH?</span>
+              </div>
+              <div class="match-card-right">
+                <div class="match-avatar">👩</div>
+                <div class="match-name">相手の親友</div>
+                <div class="match-tags">
+                  <span>映画好き</span><span>笑い上戸</span><span>カフェ巡り</span>
+                </div>
+              </div>
+            </div>
+            <button class="match-btn" id="match-btn">
+              <span>👆</span> スワイプしてマッチング
+            </button>
+          </div>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-item animate-on-scroll" data-delay="200">
+          <div class="feature-badge badge-player">プレイヤー用</div>
+          <div class="feature-header">
+            <div class="feature-num">③</div>
+            <h3>「仕方ないなぁ」承認ボタン</h3>
+          </div>
+          <p class="feature-desc">エージェント同士で話がまとまると、本人に通知。心理的負担を極限まで下げるUIで承認を促します。</p>
+          <div class="feature-demo approval-demo">
+            <div class="approval-notification" id="approval-notif">
+              <div class="approval-header">
+                <span class="approval-icon">🔔</span>
+                <span class="approval-label">TASEN通知</span>
+                <span class="approval-time">今</span>
+              </div>
+              <div class="approval-body">
+                <p><strong>さくら（親友）</strong>がデートを組んできました。</p>
+                <p class="approval-match-info">📍 渋谷・脱出ゲーム / 📅 来週土曜 14:00</p>
+              </div>
+              <div class="approval-actions">
+                <button class="approval-pass" id="approval-pass">パスする 😴</button>
+                <button class="approval-go" id="approval-go">
+                  <span class="go-text">そこまで言うなら行く</span>
+                  <span class="go-emoji">🙄💕</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="feature-item animate-on-scroll" data-delay="300">
+          <div class="feature-badge badge-date">デート支援</div>
+          <div class="feature-header">
+            <div class="feature-num">④</div>
+            <h3>強制「つり橋」エスコート</h3>
+          </div>
+          <p class="feature-desc">1対1のカフェでの「初めまして」は気まずいもの。アプリ側が会話がなくても間が持つミッション型イベントを強制提案し、コミュニケーションの負担を減らします。</p>
+          <div class="feature-demo event-demo">
+            <img src="group_activity.png" alt="グループアクティビティ" class="event-img">
+            <div class="event-cards">
+              <div class="event-card" data-delay="0">
+                <span class="event-emoji">🔐</span>
+                <span class="event-name">2対2 脱出ゲーム</span>
+                <span class="event-tag">人気No.1</span>
+              </div>
+              <div class="event-card" data-delay="100">
+                <span class="event-emoji">🌶️</span>
+                <span class="event-name">激辛フェス対決</span>
+                <span class="event-tag">盛り上がる</span>
+              </div>
+              <div class="event-card" data-delay="200">
+                <span class="event-emoji">🎨</span>
+                <span class="event-name">陶芸ペア体験</span>
+                <span class="event-tag">まったり</span>
+              </div>
+              <div class="event-card" data-delay="300">
+                <span class="event-emoji">🧗</span>
+                <span class="event-name">ボルダリング</span>
+                <span class="event-tag">つり橋効果</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 5: USE CASES ========== -->
+  <section id="usecases" class="section usecases-section">
+    <div class="section-inner">
+      <div class="section-label animate-on-scroll">
+        <span class="label-icon">🎬</span>
+        <span>USE CASES</span>
+      </div>
+      <h2 class="section-title animate-on-scroll">
+        <span class="text-gradient">利用シーン</span>
+      </h2>
+
+      <div class="usecase-timeline">
+        <!-- Scene A -->
+        <div class="usecase-item animate-on-scroll" data-delay="0">
+          <div class="usecase-marker">
+            <div class="marker-dot"></div>
+            <div class="marker-line"></div>
+          </div>
+          <div class="usecase-card">
+            <div class="usecase-scene">SCENE A</div>
+            <h3>居酒屋での「おせっかい」</h3>
+            <div class="usecase-img-wrapper">
+              <img src="izakaya_friends.png" alt="居酒屋シーン" class="usecase-img">
+            </div>
+            <p>失恋して落ち込むAを前に、友人BとCが「お前は最高だよ！次行こう！」と、その場で『TASEN』を開き、Aの魅力を入力して勝手に登録を始める。</p>
+            <div class="usecase-effect">
+              <span>✨</span> エージェント側のウェルビーイング向上＝推し活・おせっかいによる充足感
+            </div>
+          </div>
+        </div>
+
+        <!-- Scene B -->
+        <div class="usecase-item animate-on-scroll" data-delay="100">
+          <div class="usecase-marker">
+            <div class="marker-dot"></div>
+            <div class="marker-line"></div>
+          </div>
+          <div class="usecase-card">
+            <div class="usecase-scene">SCENE B</div>
+            <h3>ベッドの上での「自己肯定感回復」</h3>
+            <div class="usecase-img-wrapper">
+              <img src="healing_bedroom.png" alt="ベッドルームシーン" class="usecase-img">
+            </div>
+            <p>週末、家で引きこもっているAのスマホに通知。友達が一生懸命書いてくれた自分の「トリセツ（魅力紹介）」を読み、思わず泣きそうになる。出会う前から心が少し元気になる。</p>
+            <div class="usecase-effect">
+              <span>💗</span> 自己肯定感の回復
+            </div>
+          </div>
+        </div>
+
+        <!-- Scene C -->
+        <div class="usecase-item animate-on-scroll" data-delay="200">
+          <div class="usecase-marker">
+            <div class="marker-dot"></div>
+          </div>
+          <div class="usecase-card">
+            <div class="usecase-scene">SCENE C</div>
+            <h3>「仕方ないなぁ」で踏み出す一歩</h3>
+            <div class="usecase-quote">
+              <span class="quote-mark">❝</span>
+              <p>友達の熱意に負けて「そこまで言うなら一回だけ会ってみるわ」と承認。ガツガツせず、自然体で新しい出会いに向かうことができる。</p>
+              <span class="quote-mark">❞</span>
+            </div>
+            <div class="usecase-effect">
+              <span>🚀</span> 心理的負担ゼロで、新しい一歩を踏み出す
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 6: SUMMARY / CTA ========== -->
+  <section id="summary" class="section summary-section">
+    <div class="section-inner">
+      <div class="summary-glow"></div>
+      <div class="summary-content animate-on-scroll">
+        <div class="summary-icon">🌱</div>
+        <h2 class="summary-title">
+          このサービスの本質は<br>
+          「出会い」そのものではなく、
+        </h2>
+        <p class="summary-highlight">
+          <span class="text-gradient-warm">友人からの客観的な愛情（他己評価）を受け取り、<br>傷ついた心を癒やすこと。</span>
+        </p>
+        <p class="summary-text">
+          出会いはあくまで、その回復過程で生まれる<strong>副産物</strong>です。<br>
+          これこそが<em>「みたことも聞いたこともないヘルスケア」</em>の正体です。
+        </p>
+        <div class="summary-divider">
+          <span>💐</span>
+        </div>
+
+        <div class="summary-cta">
+          <h3>あなたも、友達に推してもらいませんか？</h3>
+          <div class="cta-buttons">
+            <button id="cta-player-btn" class="btn-primary btn-glow btn-large">
+              <span>友達に推してもらう</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <button id="cta-agent-btn" class="btn-secondary btn-large">
+              <span>友達を推す（エージェント）</span>
+            </button>
+          </div>
+          <p class="cta-note">※ これはDプロ Group6のプロトタイプです</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">TASEN</div>
+      <p class="footer-text">Dプロ Group6 プロトタイプ</p>
+      <p class="footer-copy">&copy; 2026 TASEN - 他薦型マッチングアプリ</p>
+    </div>
+  </footer>
+
+  <!-- ========== TOAST NOTIFICATION ========== -->
+  <div id="toast" class="toast hidden">
+    <div class="toast-content">
+      <span class="toast-icon">✅</span>
+      <span class="toast-message">Coming soon!</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
